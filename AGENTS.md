@@ -9,6 +9,7 @@ español.
 | Necesitas | Está en |
 |---|---|
 | Skills personales | `personal/<skill>/` |
+| Marcas de empresa para mis presentaciones (solo mías) | `marcas/<empresa>/` |
 | Todo lo de una empresa (lo que va a su repositorio) | `empresas/<empresa>/` |
 | Skills de Pronaca, incluido el estándar de datos | `empresas/pronaca/skills/` |
 | Reglas y comprobaciones de Pronaca | `empresas/pronaca/AGENTS.md` |
@@ -23,7 +24,9 @@ Cuando trabajes dentro de `empresas/<empresa>/`, sigue también su `AGENTS.md`.
 1. **Nunca se guardan secretos**: ni contraseñas, ni tokens, ni datos de tarjetas.
 2. **Lo de una empresa vive solo en `empresas/<empresa>/`.** Nada de una empresa va
    en `personal/`, y nada personal va en `empresas/`: esa carpeta se publica entera
-   en el repositorio de la empresa.
+   en el repositorio de la empresa. Única excepción: `marcas/<empresa>/` guarda la
+   marca (colores, tipografía, logos) que uso en mis presentaciones; es mía, no se
+   publica en la empresa ni se empaqueta en los `.zip`.
 3. **Los archivos `*.local.md` no se suben**: contienen cifras de negocio.
 4. **Encabezado YAML válido** en cada `SKILL.md`: `name` igual al nombre de la
    carpeta; `description` en tercera persona diciendo qué hace y cuándo usarla. En

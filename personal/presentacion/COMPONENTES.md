@@ -70,7 +70,7 @@ usan estas variables, así que al cambiar el tema cambia toda la presentación.
 |---|---|
 | `claro` | Por defecto. Presentaciones de trabajo sin marca |
 | `oscuro` | Explicar o enseñar; personales o técnicas (estilo video explicativo) |
-| Marca de empresa | `empresas/<empresa>/empresa/marca/` con `tema.css` y `logos/` |
+| Marca de empresa | `~/Documents/RepoPersonal/skills/marcas/<empresa>/` con `tema.css` y `logos/` |
 
 El validador revisa el contraste de cada par (texto sobre fondo). Si un color de
 marca no llega a 4.5:1 en letra pequeña, se usa un tono oscurecido en `--accent-ink`,

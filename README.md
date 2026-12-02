@@ -11,6 +11,7 @@ su equipo, y trae de vuelta lo que el equipo mejore.
 |---|---|---|
 | `personal/` | Lo que solo me sirve a mí: mi forma de escribir correos, `guardar-en-skill` | Mis equipos y mis cuentas de Claude y ChatGPT |
 | `empresas/pronaca/` | El estándar de datos y las skills de Pronaca, con su perfil | Mi Mac y el repositorio de Pronaca, para todo el equipo |
+| `marcas/` | La marca de cada empresa (colores, tipografía, logos) para mis presentaciones | Solo mi Mac: no se publica en la empresa ni va en los `.zip` |
 
 ## Instalar en el Mac
 

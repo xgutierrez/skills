@@ -1,7 +1,8 @@
 # Marca PRONACA para presentaciones
 
-Tema de marca para la skill personal `presentacion`. Vive aquí, y no en `personal/`,
-por la regla 2 del repositorio: lo de una empresa va solo en `empresas/<empresa>/`.
+Tema de marca para la skill personal `presentacion`. Las presentaciones son solo
+mías, así que la marca vive en `marcas/`: no va en `personal/` (que se empaqueta en
+los `.zip`) ni en `empresas/pronaca/` (que se publica en el repositorio del equipo).
 
 | Archivo | Qué es |
 |---|---|
@@ -31,5 +32,5 @@ logo rojo sobre una tarjeta blanca.
 ## Uso
 
 ```bash
-python3 <skill>/scripts/armar.py <carpeta> --tema ~/Documents/RepoPersonal/skills/empresas/pronaca/empresa/marca
+python3 <skill>/scripts/armar.py <carpeta> --tema ~/Documents/RepoPersonal/skills/marcas/pronaca
 ```

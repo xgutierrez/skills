@@ -4,7 +4,7 @@
 Uso:
   python3 armar.py <carpeta>                       tema claro, sin logo
   python3 armar.py <carpeta> --tema oscuro
-  python3 armar.py <carpeta> --tema <carpeta-de-marca>   usa su tema.css y su logo
+  python3 armar.py <carpeta> --tema ~/Documents/RepoPersonal/skills/marcas/pronaca   tema y logo de la marca
   python3 armar.py <carpeta> --tema ruta/tema.css --logo ruta/logo.png
 
 <carpeta> tiene contenido.html: las <section class="slide"> y un bloque
@@ -45,7 +45,7 @@ def resolver_tema(tema: str, logo: str | None):
             pngs = sorted(f for f in os.listdir(carpeta_logos) if f.lower().endswith((".png", ".svg", ".jpg")))
             principal = [f for f in pngs if "principal" in f] or pngs
             logo = os.path.join(carpeta_logos, principal[0]) if principal else None
-        marca = os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(tema)))) if os.path.basename(os.path.abspath(tema)) == "marca" else ""
+        marca = os.path.basename(os.path.abspath(tema))  # marcas/<empresa>
     else:
         css_ruta = tema
     if not os.path.isfile(css_ruta):

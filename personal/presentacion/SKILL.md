@@ -94,8 +94,9 @@ Tres documentos guían el trabajo; léelos en este orden:
 
 ## Marca de una empresa
 
-El tema de marca vive en `empresas/<empresa>/empresa/marca/` del repositorio de
-skills (`tema.css` y `logos/`), nunca dentro de esta skill. Si no existe (por ejemplo
+El tema de marca vive en `~/Documents/RepoPersonal/skills/marcas/<empresa>/`
+(`tema.css` y `logos/`), nunca dentro de esta skill ni en `empresas/`, porque las
+presentaciones son personales. Si no existe (por ejemplo
 en la app de Claude), usa el tema claro o el archivo de marca que adjunten, y dilo.
 
 ## Trampas conocidas
