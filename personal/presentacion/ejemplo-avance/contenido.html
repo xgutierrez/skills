@@ -1,0 +1,95 @@
+<!-- EJEMPLO INVENTADO · objetivo "Informar avance" (ver narrativas.md). Empresa Ejemplo; ninguna cifra es real. -->
+
+<section class="slide cover" data-name="inicio">
+  <div class="band" aria-hidden="true"></div>
+  <img class="logo a" alt="Logo" data-logo>
+  <div style="display:grid;gap:20px;position:relative">
+    <h1 class="a" style="--i:1">Vamos al 70 % y el cierre depende de una decisión</h1>
+    <p class="lead a" style="--i:2">Migración del sistema de reportes · avance de noviembre</p>
+    <p class="q a" style="--i:3">¿Cómo terminamos en marzo sin poner en riesgo el cierre de año?</p>
+  </div>
+  <div class="historia a" style="--i:4"></div>
+  <div class="date">Noviembre 2026</div>
+</section>
+
+<!-- LÍNEA DE TIEMPO -->
+<section class="slide" data-name="donde-estamos" data-chap="1" style="gap:26px">
+  <div class="eyebrow a">Avance · Dónde estamos</div>
+  <h2 class="a" style="--i:1">La migración va según el plan; el riesgo está en enero</h2>
+  <div class="linea centrar a" style="--i:2">
+    <div class="hito hecho"><span class="fecha">Ago</span><b>Inventario</b><span>120 reportes revisados</span></div>
+    <div class="hito hecho"><span class="fecha">Sep</span><b>Piloto</b><span>un área, sin diferencias</span></div>
+    <div class="hito ahora" data-step="1"><span class="fecha">Nov</span><b>Migración masiva</b><span>84 reportes listos</span></div>
+    <div class="hito viene" data-step="2"><span class="fecha">Ene</span><b>Reportes de cierre</b><span>coinciden con el cierre de año</span></div>
+    <div class="hito viene" data-step="3"><span class="fecha">Mar</span><b>Apagado</b><span>se retira el sistema anterior</span></div>
+  </div>
+</section>
+
+<!-- CIFRA CLAVE -->
+<section class="slide" data-name="que-logramos" data-chap="1" style="gap:24px">
+  <div class="eyebrow a">Avance · Qué logramos</div>
+  <h2 class="a" style="--i:1">Ya migramos 7 de cada 10 reportes, sin diferencias de cifras</h2>
+  <div class="cifras centrar" style="--cols:3">
+    <div class="cifra" data-step="1"><div class="valor">70<small>%</small></div><b>reportes migrados</b><span>84 de 120</span><span class="tag t-prop">según el plan</span></div>
+    <div class="cifra" data-step="2"><div class="valor">0</div><b>diferencias de cifras</b><span>en el cuadre contra el sistema anterior</span><span class="tag t-prop">validado</span></div>
+    <div class="cifra" data-step="3"><div class="valor">36</div><b>reportes pendientes</b><span>12 son de cierre contable</span><span class="tag t-warn">riesgo</span></div>
+  </div>
+</section>
+
+<!-- COMPARAR OPCIONES -->
+<section class="slide" data-name="decision" data-chap="2" style="gap:18px">
+  <div class="eyebrow a">Decisión · Reportes de cierre</div>
+  <h2 class="a" style="--i:1">Migrar en dos tandas protege el cierre de año</h2>
+  <table class="comparar centrar a" style="--i:2" data-rec="2">
+    <thead><tr><th></th><th>Todo en enero<span>como está en el plan</span></th><th>Dos tandas<span>cierre en febrero</span></th><th>Postergar<span>todo a abril</span></th></tr></thead>
+    <tbody>
+      <tr data-step="1"><th>Riesgo en el cierre</th><td><i class="no"></i>alto</td><td><i class="si"></i>bajo</td><td><i class="si"></i>bajo</td></tr>
+      <tr data-step="2"><th>Apagado en marzo</th><td><i class="si"></i>sí</td><td><i class="si"></i>sí</td><td><i class="no"></i>no</td></tr>
+      <tr data-step="3"><th>Carga del equipo</th><td><i class="no"></i>pico en enero</td><td><i class="medio"></i>repartida</td><td><i class="si"></i>baja</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- LO QUE NECESITO -->
+<section class="slide" data-name="lo-que-necesito" data-chap="3" style="gap:24px">
+  <div class="eyebrow a">Lo que necesito</div>
+  <h2 class="a" style="--i:1">Tres cosas para cerrar en marzo</h2>
+  <div class="tarjetas centrar" style="--cols:3">
+    <div class="tarjeta" data-step="1"><div class="n">1</div><span class="ico" data-ico="check"></span><b>Aprobar las dos tandas</b><span>decisión de hoy</span></div>
+    <div class="tarjeta" data-step="2"><div class="n">2</div><span class="ico" data-ico="users"></span><b>Dos personas de contabilidad</b><span>para validar en enero</span></div>
+    <div class="tarjeta" data-step="3"><div class="n">3</div><span class="ico" data-ico="shield"></span><b>Congelar cambios</b><span>en reportes de cierre hasta febrero</span></div>
+  </div>
+</section>
+
+<section class="slide thanks" data-name="gracias">
+  <h1 class="a" style="--i:1">Gracias</h1>
+  <div class="bar a" style="--i:2"></div>
+  <p class="a" style="--i:3">¿Preguntas?</p>
+  <div class="pillars a" style="--i:4"><span>70 % migrado</span><span>Cero diferencias</span><span>Dos tandas</span></div>
+</section>
+
+<script type="application/json" id="datos">
+{
+  "titulo": "Avance · Migración de reportes",
+  "capitulos": ["Avance", "Decisión", "Lo que necesito"],
+  "temas": [
+    {"nombre": "Dónde estamos", "laminas": ["inicio", "donde-estamos", "que-logramos"], "minutos": 4,
+     "mensaje": "Vamos según el plan y sin diferencias de cifras.",
+     "cierre": "Lo hecho está validado; lo que falta es el cierre."},
+    {"nombre": "La decisión", "laminas": ["decision"], "minutos": 3,
+     "mensaje": "Dos tandas protegen el cierre sin mover la fecha de apagado.",
+     "cierre": "Mismo final, menos riesgo."},
+    {"nombre": "Lo que necesito", "laminas": ["lo-que-necesito", "gracias"], "minutos": 2,
+     "mensaje": "Aprobar las dos tandas hoy.",
+     "cierre": "¿Aprobamos las dos tandas?"}
+  ],
+  "notas": {
+    "inicio": "Abrir con la cifra y la decisión. No contar la historia del proyecto.",
+    "donde-estamos": "Clic 1: dónde estamos hoy. Clics 2 y 3: lo que viene. Señalar enero.",
+    "que-logramos": "Una cifra por clic. Detenerse en la tercera: ahí está el riesgo.",
+    "decision": "Una fila por clic. La columna verde es la recomendada; decirlo en voz alta.",
+    "lo-que-necesito": "Pedir la primera tarjeta y esperar respuesta.",
+    "gracias": "Abrir preguntas."
+  }
+}
+</script>

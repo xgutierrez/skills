@@ -1,0 +1,29 @@
+/* TEMA PRONACA · paleta oficial 2025 (de la skill pronaca-pptx y la presentación de arquitectura de datos).
+   Mismas variables que personal/presentacion/temas/claro.css. */
+:root{
+  --paper:#F9F9F9;
+  --surface:#FFFFFF;
+  --ink:#000000;
+  --muted:#5A5A5A;
+  --line:#DEDEDE;
+  --neutral-soft:#EFEFEF;
+
+  --accent:#FA0026;       /* rojo PRONACA: portada, gracias, capítulo activo (áreas grandes) */
+  --accent-ink:#C8001E;   /* el mismo rojo, oscurecido, para texto pequeño (antetítulo, capítulo activo) */
+  --on-accent:#FFFFFF;
+  --accent-2:#FBAE40;     /* amarillo PRONACA */
+
+  --hoy:#C8001E;          /* rojo PRONACA oscurecido: el FA0026 no llega a 4.5:1 en texto pequeño */
+  --hoy-soft:#FFE5EA;
+  --prop:#004B49;         /* verde PRONACA */
+  --prop-soft:#E0EDEC;
+  --warn:#B04A0F;         /* ámbar oscurecido: el D9661F no llega a 4.5:1 en texto pequeño */
+  --warn-soft:#FDEDE5;
+  --extra:#6D0957;        /* morado PRONACA */
+  --extra-soft:#F2E3EE;
+  --on-strong:#FFFFFF;
+
+  --f-display:"Aptos Display","Aptos",Arial,sans-serif;  /* Aptos no está en Google Fonts: Arial de respaldo */
+  --f-body:"Aptos",Arial,sans-serif;
+  color-scheme:light;
+}

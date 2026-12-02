@@ -1,0 +1,29 @@
+/* TEMA OSCURO NEUTRO · estilo explicativo (fondo negro, pocos colores con significado).
+   Mismas variables que claro.css. */
+:root{
+  --paper:#0E0F12;
+  --surface:#17191E;
+  --ink:#F2F2EF;
+  --muted:#A9ABB1;
+  --line:#2E3138;
+  --neutral-soft:#24272D;
+
+  --accent:#FF5C6B;
+  --accent-ink:#FF5C6B;  /* acento para texto pequeño; igual a --accent si ya contrasta */
+  --on-accent:#0E0F12;
+  --accent-2:#F5C451;
+
+  --hoy:#FF8A7A;
+  --hoy-soft:#3A1F1C;
+  --prop:#4FD69C;
+  --prop-soft:#13301F;
+  --warn:#F5A54A;
+  --warn-soft:#3A2A14;
+  --extra:#B79DFF;
+  --extra-soft:#271F40;
+  --on-strong:#0E0F12;
+
+  --f-display:"Aptos Display","Aptos","Segoe UI",Arial,sans-serif;
+  --f-body:"Aptos","Segoe UI",Arial,sans-serif;
+  color-scheme:dark;
+}

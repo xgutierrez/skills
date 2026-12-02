@@ -1,0 +1,29 @@
+/* TEMA CLARO NEUTRO · por defecto. Sin marca de ninguna empresa.
+   Cada variable tiene un significado; los componentes solo usan estas variables. */
+:root{
+  --paper:#F7F7F5;        /* fondo de la lámina */
+  --surface:#FFFFFF;      /* tarjetas y recuadros */
+  --ink:#1A1A1A;          /* texto principal */
+  --muted:#575757;        /* texto secundario */
+  --line:#DCDCD8;         /* bordes finos */
+  --neutral-soft:#ECECE9; /* fondos grises suaves */
+
+  --accent:#3445C9;       /* color de la marca o del tema: portada, capítulo activo */
+  --accent-ink:#3445C9;  /* acento para texto pequeño; igual a --accent si ya contrasta */
+  --on-accent:#FFFFFF;    /* texto sobre --accent */
+  --accent-2:#F2B544;     /* acento secundario: barra de "Gracias" */
+
+  --hoy:#B42318;          /* situación actual / problema */
+  --hoy-soft:#FDECEA;
+  --prop:#0B6B5E;         /* propuesta / solución / bien */
+  --prop-soft:#E2F2EF;
+  --warn:#9A4A00;         /* alerta / atención */
+  --warn-soft:#FDF0E1;
+  --extra:#5B2FB8;        /* transversal (gobierno, seguridad, código) */
+  --extra-soft:#EEE8FB;
+  --on-strong:#FFFFFF;    /* texto sobre rellenos fuertes (insignias, recuadros "fuerte") */
+
+  --f-display:"Aptos Display","Aptos","Segoe UI",Arial,sans-serif;
+  --f-body:"Aptos","Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+}
